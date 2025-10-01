@@ -27,7 +27,12 @@ int main( ) {
         if (position <= 0 || position >= width-1)
             direction *= -1; // 反弹
 
-        Sleep(50); // 控制速度
+        Sleep(1); // 控制速度
     }
+
+    //添加这行，让程序暂停等待按键
+    printf("按任意键退出");
+    getchar(); //等待用户按键
+    
     return 0;
 }
